@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aulas de Trombone & Iniciação Musical - João Cunha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Roboto', sans-serif; background-color: #ffffff; color: #000; line-height: 1.6; }
+
+    a { text-decoration: none; }
+    h2 { text-align: center; margin-bottom: 25px; font-size:1.8em; }
+
+    section { max-width: 1000px; margin: 60px auto; padding: 0 20px; }
+
+    /* Header */
+    header {
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('imagens/joao.jpg.jpg') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 160px 20px;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+    }
+    header h1 { font-size: 3.5em; margin-bottom: 15px; }
+    header h2 { font-size: 1.8em; margin-bottom: 25px; }
+    .btn {
+      display: inline-block;
+      background-color: white;
+      color: black;
+      padding: 18px 35px;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 1.2em;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: black;
+      color: white;
+      border: 1px solid white;
+      transform: scale(1.05);
+    }
+
+    /* Sobre Mim */
+    .sobre-mim { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
+    .sobre-mim img { width: 250px; border-radius: 12px; filter: grayscale(100%); }
+    .sobre-mim p { flex: 1; font-size: 1.2em; }
+
+    /* Cards de preços */
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+    .card {
+      background-color: #f5f5f5;
+      border: 2px solid #000;
+      border-radius: 12px;
+      padding: 30px;
+      transition: 0.3s;
+    }
+    .card:hover { background-color: #eaeaea; transform: scale(1.02); }
+    .card h3 { margin-bottom: 15px; font-size:1.5em; }
+    .price { font-weight: bold; margin-bottom: 10px; font-size:1.2em; }
+    .pack { background:#000; color:#fff; padding:15px 20px; border-radius:12px; margin-top:20px; font-weight:bold; font-size:1.2em; }
+    .gratuita { font-weight: bold; margin-bottom: 12px; text-transform: uppercase; color:#d63333; font-size:1.1em; }
+
+    /* Info Boxes (Horários e Pagamentos) */
+    .info-box {
+      background-color: #f8f8f8;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      padding: 30px;
+      margin-top: 25px;
+      font-size:1.1em;
+    }
+
+    /* Contacto */
+    .contacto form { display: flex; flex-direction: column; gap: 18px; }
+    input, select, textarea {
+      padding: 14px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+    input[type="submit"] {
+      background-color: black;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 1.1em;
+      padding: 15px 0;
+      transition: 0.3s;
+    }
+    input[type="submit"]:hover { background-color: #333; transform: scale(1.02); }
+
+    .whatsapp-btn {
+      display: inline-block;
+      background-color: black;
+      color: white;
+      padding: 15px 35px;
+      border-radius: 10px;
+      font-weight: bold;
+      margin-top: 15px;
+      text-align: center;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+    .whatsapp-btn:hover { background-color: #333; transform: scale(1.05); }
+
+    footer {
+      background-color: black;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 50px;
+      font-size: 1em;
+    }
+
+    /* Responsivo */
+    @media(max-width:600px){
+      header h1 { font-size: 2.5em; }
+      header h2 { font-size: 1.3em; }
+      .sobre-mim { flex-direction: column; text-align: center; }
+      .sobre-mim p { font-size: 1.1em; }
+      .cards { gap:20px; }
+      .card { padding:20px; }
+      .pack { font-size:1.1em; padding:10px 15px; }
+      input[type="submit"], .btn, .whatsapp-btn { font-size:1em; padding:12px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Aulas de Trombone & Iniciação Musical</h1>
+    <h2>Presencial ou Online • Primeira Aula Gratuita</h2>
+    <a href="#contacto" class="btn">Marcar Aula</a>
+  </header>
+
+  <!-- Sobre Mim -->
+  <section id="sobre-mim">
+    <h2>Sobre Mim</h2>
+    <div class="sobre-mim">
+      <img src="imagens/joao2.jpg.png" alt="João Cunha com trombone">
+      <p>Olá, sou o <strong>João Cunha</strong>, estudante de trombone em formação avançada de conservatório.
+      Dou aulas adaptadas a cada aluno, com foco na técnica, musicalidade e motivação.</p>
+    </div>
+  </section>
+
+  <!-- Preços -->
+  <section id="aulas">
+    <h2>Modalidades e Valores</h2>
+    <div class="cards">
+      <!-- Trombone -->
+      <div class="card">
+        <div class="gratuita">Primeira aula gratuita!</div>
+        <h3>🎺 Trombone</h3>
+        <div class="price">30 minutos — 8€</div>
+        <div class="price">45 minutos — 11€</div>
+        <div class="price">60 minutos — 13€</div>
+        <div class="pack">Pack Mensal (5 aulas de 60 min) — 50€</div>
+      </div>
+
+      <!-- Iniciação Musical -->
+      <div class="card">
+        <div class="gratuita">Primeira aula gratuita!</div>
+        <h3>🎵 Iniciação Musical</h3>
+        <div class="price">30 minutos — 6€</div>
+        <div class="price">45 minutos — 8€</div>
+        <div class="price">60 minutos — 10€</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horários -->
+  <section>
+    <h2>Horários Disponíveis</h2>
+    <div class="info-box">
+      <p><strong>Segunda:</strong> 19:30 – 21:00</p>
+      <p><strong>Terça:</strong> 18:00 – 21:00</p>
+      <p><strong>Quarta a Sexta:</strong> 19:30 – 21:00</p>
+      <p><strong>Sábado:</strong> 14:30 – 18:30</p>
+      <p><strong>Domingo:</strong> Horário a combinar</p>
+    </div>
+  </section>
+
+  <!-- Pagamentos -->
+  <section>
+    <h2>Pagamentos</h2>
+    <div class="info-box">
+      <p>💵 Dinheiro (aulas presenciais)</p>
+      <p>📲 MBWay</p>
+      <p><strong>Opções de pagamento:</strong></p>
+      <p>- No final de cada aula</p>
+      <p>- No final de cada mês</p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contacto / Agendamento</h2>
+    <div class="contacto">
+      <form action="mailto:cunhajoao454@gmail.com" method="post" enctype="text/plain">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="mensagem" rows="4" placeholder="Mensagem" required></textarea>
+        <select name="tipo_aula">
+          <option>🎺 Trombone</option>
+          <option>🎵 Iniciação Musical</option>
+        </select>
+        <input type="submit" value="Enviar para Gmail">
+      </form>
+
+      <a class="whatsapp-btn" href="https://wa.me/351934693899?text=Olá!%20Gostaria%20de%20marcar%20uma%20aula." target="_blank">
+        Enviar pelo WhatsApp
+      </a>
+
+      <p style="text-align:center; margin-top:15px;">
+        📞 934 693 899 • ✉ cunhajoao454@gmail.com
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 João Cunha – Aulas de Trombone & Iniciação Musical
+  </footer>
+
+</body>
+</html>
